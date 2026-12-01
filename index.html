@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Ludo Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>🎲 LUDO STAR</h1>
+      <p>Four players · One board · Have fun!</p>
+    </header>
+
+    <section class="game-layout">
+      <div class="board-wrap">
+        <canvas id="board" width="600" height="600"></canvas>
+      </div>
+      <aside class="controls">
+        <h2 id="turn">Red's turn</h2>
+        <div id="dice" class="dice">🎲</div>
+        <button id="rollBtn">ROLL DICE</button>
+        <p id="message">Roll the dice to begin.</p>
+        <div class="scores">
+          <h3>Players</h3>
+          <p>🔴 Red: <span id="redScore">0/4</span></p>
+          <p>🟢 Green: <span id="greenScore">0/4</span></p>
+          <p>🟡 Yellow: <span id="yellowScore">0/4</span></p>
+          <p>🔵 Blue: <span id="blueScore">0/4</span></p>
+        </div>
+        <button id="restartBtn" class="restart">NEW GAME</button>
+      </aside>
+    </section>
+    <p class="hint">After rolling, click one of your highlighted tokens to move it.</p>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
